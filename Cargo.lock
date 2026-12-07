@@ -102,9 +102,9 @@ dependencies = [
 
 [[package]]
 name = "cargo-config2"
-version = "0.1.45"
+version = "0.1.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "855d1b74d8faf6c56e02ddbb8a60f6eae479bba5ee6ee29cddee73fe9484f261"
+checksum = "c9e40619437838c15a8ee9031adfeb9186e3a361355f7f718fbf133e363dee70"
 dependencies = [
  "serde",
  "serde_derive",
