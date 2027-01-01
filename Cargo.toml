@@ -43,7 +43,7 @@ path = "src/main.rs"
 
 [dependencies]
 anyhow = "=1.0.106"
-guppy = "=0.19.1"
+guppy = "=0.19.3"
 log = { version = "=0.4.35", features = ["std"] }
 napi = { version = "=2.16.17", features = ["error_anyhow"], optional = true }
 napi-derive = { version = "=2.16.13", optional = true }
